@@ -74,7 +74,7 @@ function CountryMap({ enableCustomizer = false, title = "India", markers = [], f
 
     const downloadTopoJSON = async () => {
         try {
-            const response = await fetch('https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@latest/topojson/india.topo.json');
+            const response = await fetch('https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@latest/topojson/india.json');
             const topoData = await response.json();
             const blob = new Blob([JSON.stringify(topoData)], { type: 'application/json' });
             const url = URL.createObjectURL(blob);
